@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://zikaishu.github.io/sitemap.xml
