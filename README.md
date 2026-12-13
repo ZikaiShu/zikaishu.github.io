@@ -9,7 +9,7 @@ python3 build.py
 python3 -m http.server 8765 --bind 127.0.0.1 --directory docs
 ```
 
-Open [the English homepage](http://127.0.0.1:8765/), [the Japanese homepage](http://127.0.0.1:8765/ja/), or [the Simplified Chinese homepage](http://127.0.0.1:8765/zh/). The generated pages can also be opened directly from the `docs` folder.
+Open [the English homepage](https://zikaishu.github.io/, [the Japanese homepage](https://zikaishu.github.io/ja/), or [the Simplified Chinese homepage](http://zikaishu.github.io/zh/). The generated pages can also be opened directly from the `docs` folder.
 
 ## Update the site
 
