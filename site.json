@@ -18,7 +18,6 @@
     ],
     "contactProfile": "ResearchGate",
     "publicEmail": null,
-    "showTeaching": false,
     "cv": null,
     "awards": []
   },
@@ -181,13 +180,6 @@
       "accepted": "Accepted Papers",
       "acceptedStatus": "Accepted, not yet published",
       "patent": "Patents",
-      "teachingNav": "Teaching",
-      "teaching": "Teaching Experience",
-      "teachingItems": [
-        "Teaching Assistant for a Chinese language course at Tohoku University",
-        "Research guidance and feedback for students in the laboratory",
-        "Guidance and feedback on research paper writing"
-      ],
       "academicProfiles": "Academic Profiles",
       "contact": "Contact",
       "contactCopy": "For academic inquiries, please contact me through ResearchGate.",
@@ -243,13 +235,6 @@
       "accepted": "採録済み論文",
       "acceptedStatus": "採録済み・未刊行",
       "patent": "特許",
-      "teachingNav": "教育",
-      "teaching": "教育経験",
-      "teachingItems": [
-        "東北大学の中国語科目におけるティーチング・アシスタント",
-        "研究室の学生への研究支援と助言",
-        "研究論文の執筆支援とフィードバック"
-      ],
       "academicProfiles": "研究者プロフィール",
       "contact": "連絡先",
       "contactCopy": "研究に関するお問い合わせは、ResearchGateからご連絡ください。",
@@ -305,9 +290,6 @@
       "accepted": "已录用论文",
       "acceptedStatus": "已录用，尚未正式出版",
       "patent": "专利",
-      "teachingNav": "教学",
-      "teaching": "教学经历",
-      "teachingItems": ["日本东北大学中文课程教学助理", "研究室学生研究指导与反馈", "研究论文写作指导与反馈"],
       "academicProfiles": "学术档案",
       "contact": "联系方式",
       "contactCopy": "如有学术交流或合作事项，欢迎通过 ResearchGate 联系我。",

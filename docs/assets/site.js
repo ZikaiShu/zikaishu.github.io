@@ -18,7 +18,7 @@
   };
   const legacySections = {
     about: "about/", "about-section": "about/", education: "about/#education",
-    teaching: "about/", research: "research/", publications: "publications/",
+    research: "research/", publications: "publications/",
     journal: "publications/#journal", conference: "publications/#conference",
     accepted: "publications/#accepted", patents: "publications/#patent",
     patent: "publications/#patent", "academic-profiles": "contact/#academic-profiles",

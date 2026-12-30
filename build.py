@@ -307,8 +307,6 @@ def primary_content(route, data, locale, labels, articles):
             education.append(f'<li><p class="period">{date_markup(dates["from"],locale)} – {end}</p><h3>{escape(entry["institution"])}</h3><p>{escape(entry["degree"])}</p></li>')
         details = f'<ol class="education-list" role="list">{"".join(education)}</ol><p class="program-note">{escape(q["wise"])}</p>'
         extra = ""
-        if person.get("showTeaching", True):
-            extra += page_section(q["teaching"], item_list(q["teachingItems"]), "teaching")
         if person["cv"]:
             extra += page_section(q["cv"], ext_link(person["cv"], q["cv"]), "cv")
         if person["awards"]:

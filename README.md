@@ -73,7 +73,7 @@ Run `python build.py` to regenerate all article pages, categories, Home, Thought
 
 ## Update the academic profile
 
-- Edit `site.json` for curated profile details, education, teaching, and research interests. Review all three locale strings when changing a position or institution.
+- Edit `site.json` for curated profile details, education, and research interests. Review all three locale strings when changing a position or institution.
 - Add each research output once under `works`, preserving confirmed title, author order, date, venue, DOI and page information. Use `YYYY-MM` when only the month is known. Keep accepted papers separate until formally published.
 - Add only approved public CV, award, or contact information. Keep private materials, research code, credentials, and datasets outside this repository.
 - Update `src/i18n/*.json` for localized navigation, project descriptions, and presentation text. No article content is duplicated across templates.
