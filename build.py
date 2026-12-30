@@ -307,11 +307,13 @@ def primary_content(route, data, locale, labels, articles):
             education.append(f'<li><p class="period">{date_markup(dates["from"],locale)} – {end}</p><h3>{escape(entry["institution"])}</h3><p>{escape(entry["degree"])}</p></li>')
         details = f'<ol class="education-list" role="list">{"".join(education)}</ol><p class="program-note">{escape(q["wise"])}</p>'
         extra = ""
+        if person.get("showTeaching", True):
+            extra += page_section(q["teaching"], item_list(q["teachingItems"]), "teaching")
         if person["cv"]:
             extra += page_section(q["cv"], ext_link(person["cv"], q["cv"]), "cv")
         if person["awards"]:
             extra += page_section(q["awards"], item_list([a[locale] for a in person["awards"]]), "awards")
-        return intro + f'<div class="hero compact">{identity(data,locale,labels).replace("<h1>","<h2>").replace("</h1>","</h2>")}<div class="hero-copy">{paragraph_list(q["bio"])}</div></div>' + page_section(q["education"], details, "education") + page_section(q["teaching"], item_list(q["teachingItems"]), "teaching") + extra
+        return intro + f'<div class="hero compact">{identity(data,locale,labels).replace("<h1>","<h2>").replace("</h1>","</h2>")}<div class="hero-copy">{paragraph_list(q["bio"])}</div></div>' + page_section(q["education"], details, "education") + extra
     if route == "research":
         return intro + page_section(q["research"], item_list(q["focus"], "interests"), "research-interests") + page_section(labels["related"], item_list(labels["relatedTopics"], "interests")) + page_section(labels["researchActivity"], research_tracks(locale, labels)) + page_section(labels["githubProfile"], f'<p>{escape(labels["researchRepoNote"])}</p><div class="actions">{ext_link(GITHUB,labels["githubProfile"],"button")}{link(locale,"projects",nav["projects"],"button")}</div>')
     if route == "publications":
