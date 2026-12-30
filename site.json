@@ -12,7 +12,9 @@
     "profiles": [
       {"name": "ORCID", "detail": "0009-0007-6831-5200", "url": "https://orcid.org/0009-0007-6831-5200"},
       {"name": "Google Scholar", "url": "https://scholar.google.com/citations?user=EAylREoAAAAJ"},
-      {"name": "ResearchGate", "url": "https://www.researchgate.net/profile/Zikai-Shu"}
+      {"name": "ResearchGate", "url": "https://www.researchgate.net/profile/Zikai-Shu"},
+      {"name": "researchmap", "url": "https://researchmap.jp/ZikaiShu"},
+      {"name": "GitHub", "url": "https://github.com/ZikaiShu"}
     ],
     "contactProfile": "ResearchGate",
     "publicEmail": null,

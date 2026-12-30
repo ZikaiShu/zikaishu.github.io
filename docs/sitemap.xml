@@ -1,6 +1,42 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://zikaishu.github.io/</loc></url>
-  <url><loc>https://zikaishu.github.io/ja/</loc></url>
+  <url><loc>https://zikaishu.github.io/en/</loc></url>
+  <url><loc>https://zikaishu.github.io/en/about/</loc></url>
+  <url><loc>https://zikaishu.github.io/en/research/</loc></url>
+  <url><loc>https://zikaishu.github.io/en/publications/</loc></url>
+  <url><loc>https://zikaishu.github.io/en/projects/</loc></url>
+  <url><loc>https://zikaishu.github.io/en/thoughts/</loc></url>
+  <url><loc>https://zikaishu.github.io/en/contact/</loc></url>
+  <url><loc>https://zikaishu.github.io/en/thoughts/education/</loc></url>
+  <url><loc>https://zikaishu.github.io/en/thoughts/daily-life/</loc></url>
+  <url><loc>https://zikaishu.github.io/en/thoughts/society-philosophy/</loc></url>
+  <url><loc>https://zikaishu.github.io/en/thoughts/technology/</loc></url>
+  <url><loc>https://zikaishu.github.io/en/thoughts/others/</loc></url>
+  <url><loc>https://zikaishu.github.io/en/thoughts/education/from-grades-to-life-planning/</loc></url>
   <url><loc>https://zikaishu.github.io/zh/</loc></url>
+  <url><loc>https://zikaishu.github.io/zh/about/</loc></url>
+  <url><loc>https://zikaishu.github.io/zh/research/</loc></url>
+  <url><loc>https://zikaishu.github.io/zh/publications/</loc></url>
+  <url><loc>https://zikaishu.github.io/zh/projects/</loc></url>
+  <url><loc>https://zikaishu.github.io/zh/thoughts/</loc></url>
+  <url><loc>https://zikaishu.github.io/zh/contact/</loc></url>
+  <url><loc>https://zikaishu.github.io/zh/thoughts/education/</loc></url>
+  <url><loc>https://zikaishu.github.io/zh/thoughts/daily-life/</loc></url>
+  <url><loc>https://zikaishu.github.io/zh/thoughts/society-philosophy/</loc></url>
+  <url><loc>https://zikaishu.github.io/zh/thoughts/technology/</loc></url>
+  <url><loc>https://zikaishu.github.io/zh/thoughts/others/</loc></url>
+  <url><loc>https://zikaishu.github.io/zh/thoughts/education/from-grades-to-life-planning/</loc></url>
+  <url><loc>https://zikaishu.github.io/ja/</loc></url>
+  <url><loc>https://zikaishu.github.io/ja/about/</loc></url>
+  <url><loc>https://zikaishu.github.io/ja/research/</loc></url>
+  <url><loc>https://zikaishu.github.io/ja/publications/</loc></url>
+  <url><loc>https://zikaishu.github.io/ja/projects/</loc></url>
+  <url><loc>https://zikaishu.github.io/ja/thoughts/</loc></url>
+  <url><loc>https://zikaishu.github.io/ja/contact/</loc></url>
+  <url><loc>https://zikaishu.github.io/ja/thoughts/education/</loc></url>
+  <url><loc>https://zikaishu.github.io/ja/thoughts/daily-life/</loc></url>
+  <url><loc>https://zikaishu.github.io/ja/thoughts/society-philosophy/</loc></url>
+  <url><loc>https://zikaishu.github.io/ja/thoughts/technology/</loc></url>
+  <url><loc>https://zikaishu.github.io/ja/thoughts/others/</loc></url>
+  <url><loc>https://zikaishu.github.io/ja/thoughts/education/from-grades-to-life-planning/</loc></url>
 </urlset>
